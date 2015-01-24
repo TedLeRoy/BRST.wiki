@@ -30,6 +30,6 @@ Languages used in creating and maintaining the tool:
 Contributing to the project:
 
 - The BRST is an open source project. You can download and modify the files. If you would like to share new functionality or a new feature, please test your changes and issue a pull request at <https://github.com/TedLeRoy/BRST/compare>
-- Tell me about features you'd like to see
-- Report bugs
+- Tell me about features you'd like to see <https://github.com/TedLeRoy/BRST/issues>
+- Report bugs at <https://github.com/TedLeRoy/BRST/issues>
 - Tell people about the project
