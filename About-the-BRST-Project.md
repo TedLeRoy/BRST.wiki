@@ -14,6 +14,12 @@ Some major features:
     - Configuring logging and network time protocol
     - Logging administrator changes to the configuration
 
+- Security of the tool itself:
+    - Site is hosted on a server that supports HTTPS
+    - A valid certificate from GoDaddy is applied to the site
+    - Processing occurs on the browser side (on your computer), not on the server
+    - If you're still concerned, you can download the files and run it on your own web server
+
 Languages used in creating and maintaining the tool:
 
 - Hypertext Markup Language - HTML - used for presentation of all the pages
