@@ -1,8 +1,8 @@
 Welcome to the BRST wiki!
 
-The Border Router Security Tool requests some input from the user. The input is used to generate a secure configuration file that can be copied, saved, and pasted into the router via a terminal connection.
+The Border Router Security Tool requests some input from you. The input is used to generate a secure configuration file that can be copied, saved, and pasted into your router via a terminal connection.
 
-It is web based. To use it, just visit https://borderroutersec.org, or download a .zip of all the files from  <https://github.com/TedLeRoy/BRST/archive/master.zip> and upload them to the web root on you own server. Browse to the web root of that server, and fill out the form then click submit as you would at the hosted site.
+It is web based. To use it, just visit <https://borderroutersec.org>, or download a .zip of all the files from  <https://github.com/TedLeRoy/BRST/archive/master.zip> and upload them to the web root on you own server. Browse to the web root of that server, and fill out the form then click submit as you would at the hosted site.
 
 Some major features:
 
@@ -23,7 +23,7 @@ Languages used in creating and maintaining the tool:
 
 Contributing to the project:
 
-- The BRST is an open source project. You can download and modify the files. If you would like to share new functionality or a new feature, please test your changes and issue a pull request through GitHub for this project
+- The BRST is an open source project. You can download and modify the files. If you would like to share new functionality or a new feature, please test your changes and issue a pull request at <https://github.com/TedLeRoy/BRST/compare>
 - Tell me about features you'd like to see
 - Report bugs
 - Tell people about the project
